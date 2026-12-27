@@ -12,10 +12,10 @@
 
 | Item | Status | Regulatory Impact |
 | :--- | :--- | :--- |
-| **Academic Degree** | 4-year **B.Eng in Electrical & Electronic Engineering** (*Seoul Digital University*, CGPA 4.13/4.5 — 95.77%) — **Estonian ENIC/NARIC recognised** as equivalent to an Estonian Bachelor's degree | Directly satisfies the recognised university technical degree requirement for **Category C Academic Route** (`66.A.30(a)(5)`). |
+| **Academic Degree** | 4-year **B.Eng in Electrical & Electronic Engineering** — **Estonian ENIC/NARIC recognised** as equivalent to an Estonian Bachelor's degree | Directly satisfies the recognised university technical degree requirement for **Category C Academic Route** (`66.A.30(a)(5)`). |
 | **Basic Exam Waivers (`66.B.405`)** | **None expected** (non-EU university) | Sit all required **EASA Part-147 (`Form 148`)** exams in English. Passes remain valid for **10 years** (`66.A.25`) across all EASA Member States. |
 | **Skilled Worker 3-Yr OJT (`66.A.30(a)(2)(ii)`)** | **Pending Transpordiamet written confirmation** | Determines whether basic `B1.1`/`B2` floor is **3 years** (skip Part-147 school) vs. **5 years** direct / **2 years** with a `Form 148a` Part-147 basic course. |
-| **Current Exam Progress** | `M13` Attempt #1: **57%** (failed) | **90-day cooldown** (`Appendix II, 1.11`); **2 consecutive attempts remaining** before a 1-year lockout (`Appendix II, 1.13`). |
+| **Retake Rules (`Appendix II, 1.11–1.13`)** | 90-day cooldown after fail (30d w/ Part-147 retraining); 3 consecutive fails → 1-year lockout | Target **≥ 85%** on timed mocks before sitting large modules like `M13`. |
 
 ---
 
@@ -51,7 +51,7 @@ Pass mark is **75%** on every module (3-option MCQs, 75 s/question). Passing any
 | **M9** | Human Factors | Shared (`B1.1`/`B2`) | 20 Q / 25m | 1 | High-ROI CV booster if applying directly to MROs |
 | **M10** | Aviation Legislation | Shared (`B1.1`/`B2`) | 40 Q / 50m | 1 | High-ROI CV booster if applying directly to MROs |
 | **M11A** | Turbine Aeroplane Structures & Systems | `B1.1` only | 140 Q / 175m | — | Core mechanical systems |
-| **M13** | Aircraft Aerodynamics, Structures & Systems | `B2` only | **188 Q / 235m** | — | **Attempt #1: 57%.** Zero overlap with `B1.1` school. Do **not** sit Attempt #2 until scoring **≥ 85%** on 3 timed mocks |
+| **M13** | Aircraft Aerodynamics, Structures & Systems | `B2` only | **188 Q / 235m** | — | Zero overlap with `B1.1` school; hit **≥ 85%** on 3 timed mocks before sitting |
 | **M14** | Propulsion (Avionics) | `B2` only | 24 Q / 30m | — | Typically credited if `M15` is passed (`B1.1 → B2` bridge) |
 | **M15** | Gas Turbine Engine | `B1.1` only | 92 Q / 115m | — | Core `B1.1` propulsion |
 | **M17** | Propeller | `B1.1` only | 32 Q / 40m | — | Core `B1.1` propeller systems |
@@ -61,10 +61,9 @@ Pass mark is **75%** on every module (3-option MCQs, 75 s/question). Passing any
 
 ---
 
-## `M13` Retake Recovery Plan (57% → ≥ 85% Mock Gate)
+## `M13` Study Focus Breakdown (188 Q / 235 min)
 
-* **Gap to pass:** 57% (~107/188) → 75% (141/188) = **~34 additional correct answers**.
-* **70% of study time (brand-new non-EEE chapters):** `13.1` Theory of Flight (incl. Rotary Wing cyclic/collective), `13.2` Structures, `13.7` Flight Controls (`ATA 27`), `13.11/13.13` Pneumatics & Air Cond/Pressurization (`ATA 36/21`), `13.14–13.18` Fire (`26`), Fuel (`28`), Hydraulics (`29`), Ice/Rain (`30`), Landing Gear (`32`).
+* **70% of study time (non-EEE aircraft mechanical chapters):** `13.1` Theory of Flight (incl. Rotary Wing cyclic/collective), `13.2` Structures, `13.7` Flight Controls (`ATA 27`), `13.11/13.13` Pneumatics & Air Cond/Pressurization (`ATA 36/21`), `13.14–13.18` Fire (`26`), Fuel (`28`), Hydraulics (`29`), Ice/Rain (`30`), Landing Gear (`32`).
 * **25% of study time (high-weight aviation EEE):** `13.3` Autoflight (`ATA 22`), `13.4` Comms/Nav (`ATA 23/34` — VHF/HF/VOR/ILS/DME/ADF/TCAS/Weather Radar bands & logic), `13.8` Instruments (`ATA 31` — pitot-static, gyros, EFIS/ECAM).
 * **5% of study time (quick review):** `13.5` Electrical (`24`), `13.9` Lights (`33`), `13.20` IMA (`42`), `13.21` Cabin (`44`), `13.22` Info Systems (`46`), `13.6/13.19`.
 
